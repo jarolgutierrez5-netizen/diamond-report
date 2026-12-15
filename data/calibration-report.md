@@ -1,6 +1,6 @@
 # Model Calibration Report
 
-Generated 2026-12-08 04:27 UTC by the weekly calibration-report workflow.
+Generated 2026-12-15 12:03 UTC by the weekly calibration-report workflow.
 Re-run any of these locally any time: `node scripts/analyze-<name>-matchups.mjs`.
 
 ## HR Threats
